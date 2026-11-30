@@ -31,7 +31,8 @@ function loop() {
   t += 0.02;
   const y = Math.min(scrollY, 900) * 0.04;
   const bob = Math.sin(t) * 4;
-  avatar.style.transform = `translateY(${-y + bob}px) rotate(${Math.sin(t * .6) * 1.2}deg)`;
+  avatar.style.transform = `translate(-50%, ${-y + bob}px) rotate(${Math.sin(t * .6) * 1.2}deg)`;
+  avatar.style.opacity = Math.max(.45, 1 - scrollY / 900);
   requestAnimationFrame(loop);
 }
 if (!matchMedia("(prefers-reduced-motion: reduce)").matches) loop();
