@@ -3,132 +3,117 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Sobre jacoecom — ecom con IA</title>
+  <title>jacoecom — ecom con IA</title>
   <meta name="description" content="Hago ecom con IA. Profesional de Negocios y Tecnología de ICESI.">
-  <meta property="og:title" content="Sobre jacoecom">
+  <meta property="og:title" content="jacoecom">
   <meta property="og:description" content="Hago ecom con IA.">
   <meta property="og:image" content="assets/jacoecom-r2.png">
   <link rel="icon" href="assets/jacoecom-r2.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Mansalva&family=Cormorant+Upright:wght@400;500;600&family=Nunito:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <!-- Escena fija: fondo + avatar que se mueve con el scroll -->
-  <div class="scene" aria-hidden="true">
-    <div class="bg"></div>
-    <img id="avatar" src="assets/jacoecom-r2.png" alt="" width="1536" height="1536">
-  </div>
-  <div class="scrim" aria-hidden="true"></div>
-  <div class="glass-rail" aria-hidden="true"></div>
-  <div class="hero-gradient" aria-hidden="true"></div>
+  <!-- Escena fija: cielo + pasto + avatar -->
+  <div class="sky" aria-hidden="true"><i class="cloud c1"></i><i class="cloud c2"></i><i class="cloud c3"></i></div>
+  <div class="grass" aria-hidden="true"></div>
+  <img id="avatar" class="avatar" src="assets/jacoecom-r2.png" alt="" width="1536" height="1536">
 
-  <!-- Marco decorativo del hero -->
-  <div class="hero-chrome" id="chrome" aria-hidden="true">
-    <div class="hero-frame"></div>
-    <span class="hero-mark tl">+</span><span class="hero-mark tr">+</span>
-    <span class="hero-mark bl">+</span><span class="hero-mark br">+</span>
-    <div class="hero-meta hm-tl"><span class="hm-name">jacoecom</span>Negocios &amp; Tecnología</div>
-    <div class="hero-meta hm-tr">Ecom con IA</div>
-    <div class="hero-meta hm-bl">LATAM</div>
-    <div class="hero-meta hm-right">Sigue bajando</div>
-  </div>
+  <header class="bar">
+    <a class="brand" href="#top"><img src="assets/jacoecom-r2.png" alt="" width="22" height="22"> jacoecom</a>
+    <nav>
+      <a href="#resultados">Resultados</a>
+      <a href="#trayectoria">Trayectoria</a>
+      <a href="#nodo">Comunidad</a>
+      <a class="pill" href="https://www.instagram.com/jacoecom/" target="_blank" rel="noopener">Instagram</a>
+    </nav>
+  </header>
 
-  <!-- Redes -->
-  <nav class="pills" aria-label="Redes">
-    <a href="https://x.com/jacoecom" target="_blank" rel="noopener">X</a>
-    <a href="https://www.instagram.com/jacoecom/" target="_blank" rel="noopener">Instagram</a>
-    <a href="https://www.youtube.com/@jacoecom" target="_blank" rel="noopener">YouTube</a>
-    <a href="https://www.linkedin.com/in/jacobo-penilla-390183374/" target="_blank" rel="noopener">LinkedIn</a>
-  </nav>
-
-  <main class="content">
+  <main id="top">
     <section class="hero">
-      <div class="about">
-        <h1 class="about-title">Sobre jacoecom</h1>
-        <p class="about-body">
-          Hago <em>ecom con IA</em>. Profesional de Negocios y Tecnología de ICESI,
-          construyendo tiendas, campañas y páginas web, y compartiendo todo en público.
-        </p>
+      <h1>Hey <span id="swap">amigo</span>,<br>hago ecom con IA</h1>
+      <div class="hero-cta">
+        <a class="btn" href="https://chat.whatsapp.com/Fb8xyDe8sBm7F8f1YbHhme" target="_blank" rel="noopener">Entrar a Nodo Founders</a>
+        <a class="play" href="#trayectoria"><span class="orb">▶</span> Ver mi trayectoria</a>
       </div>
-      <div class="scroll-cue" aria-hidden="true">
-        <span class="scroll-cue-label">Scroll</span>
-        <span class="scroll-cue-track"><span class="scroll-cue-dot"></span></span>
+      <nav class="social" aria-label="Redes">
+        <a href="https://x.com/jacoecom" target="_blank" rel="noopener">X</a>
+        <a href="https://www.instagram.com/jacoecom/" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.youtube.com/@jacoecom" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.linkedin.com/in/jacobo-penilla-390183374/" target="_blank" rel="noopener">LinkedIn</a>
+      </nav>
+    </section>
+
+    <!-- Resultados -->
+    <section class="win dark reveal" id="resultados">
+      <div class="title"><i class="ico">▮</i><span>Resultados</span><div class="ctrl"><b class="min"></b><b class="max"></b><b class="x"></b></div></div>
+      <div class="body">
+        <div class="stats">
+          <div class="stat"><small>Vendido con dropshipping e IA</small><strong>$30M+</strong></div>
+          <div class="stat"><small>Fotos de producto editadas con IA, 0 errores</small><strong>457</strong><em>por US$6,43 en total</em></div>
+          <div class="stat"><small>Vistas en Instagram, 90 días</small><strong>113K</strong><em>42K cuentas alcanzadas</em></div>
+        </div>
+        <p class="note">Instagram: @jacoecom, 90 días a septiembre de 2026.</p>
       </div>
     </section>
 
-    <section class="resume">
-      <h2 class="resume-title">Trayectoria</h2>
-      <div class="timeline">
-        <article class="tl-entry">
-          <span class="tl-dot"></span>
-          <p class="tl-period">Formación</p>
-          <h3 class="tl-name">ICESI</h3>
-          <p class="tl-role">Profesional en Negocios y Tecnología</p>
-          <ul>
-            <li>Negocios, estrategia y tecnología bajo el mismo techo</li>
-            <li>Aprender haciendo: cada clase, un experimento</li>
-          </ul>
-        </article>
+    <h2 class="section" id="trayectoria">Trayectoria</h2>
 
-        <article class="tl-entry">
-          <span class="tl-dot"></span>
-          <p class="tl-period">Primer negocio</p>
-          <h3 class="tl-name">Dropshipping contra entrega</h3>
-          <p class="tl-role">Fundador y operador</p>
-          <ul>
-            <li>Del producto al pedido entregado, con números reales</li>
-            <li>Lo que ningún curso enseña: logística, devoluciones y caja</li>
-          </ul>
-        </article>
-
-        <article class="tl-entry">
-          <span class="tl-dot"></span>
-          <p class="tl-period">Pauta</p>
-          <h3 class="tl-name">Meta Ads</h3>
-          <p class="tl-role">Estratega de campañas</p>
-          <ul>
-            <li>Pauta para un negocio local, medida por lo que entra a caja</li>
-            <li>Creativos, pruebas y escalado con ayuda de IA</li>
-          </ul>
-        </article>
-
-        <article class="tl-entry">
-          <span class="tl-dot"></span>
-          <p class="tl-period">Web</p>
-          <h3 class="tl-name">Páginas que venden</h3>
-          <p class="tl-role">Diseño y desarrollo</p>
-          <ul>
-            <li>Sitio web completo para un negocio de autos</li>
-            <li>Simple, rápido y claro en segundos</li>
-          </ul>
-        </article>
-
-        <article class="tl-entry">
-          <span class="tl-dot"></span>
-          <p class="tl-period">Ahora</p>
-          <h3 class="tl-name">jacoecom</h3>
-          <p class="tl-role">Creador de contenido</p>
-          <ul>
-            <li>Ecom con IA para LATAM, explicado sin humo</li>
-            <li>Todo lo que aprendo lo comparto en público</li>
-          </ul>
-        </article>
-
-        <article class="tl-entry last">
-          <span class="tl-dot"></span>
-          <p class="tl-period">Comunidad</p>
-          <h3 class="tl-name">Nodo Founders</h3>
-          <p class="tl-role">Founders de LATAM</p>
-          <ul>
-            <li>La comunidad de la que hago parte. Entra y construye en grupo.</li>
-          </ul>
-          <a class="btn" href="https://chat.whatsapp.com/Fb8xyDe8sBm7F8f1YbHhme" target="_blank" rel="noopener">Entrar al grupo de WhatsApp</a>
-        </article>
+    <article class="win light reveal">
+      <div class="title"><i class="ico">①</i><span>ICESI — Negocios y Tecnología</span><div class="ctrl"><b class="min"></b><b class="max"></b><b class="x"></b></div></div>
+      <div class="body">
+        <p>Estudio Negocios, Estrategia y Tecnología en ICESI. Soy monitor de redes sociales de mi facultad, representante estudiantil de mi carrera y parte de Nova, un grupo estudiantil. En noviembre le presenté al decano los pedidos de los estudiantes en un deck de 13 láminas.</p>
       </div>
-      <footer>© <span id="y">2026</span> jacoecom</footer>
+    </article>
+
+    <article class="win light reveal">
+      <div class="title"><i class="ico">②</i><span>Dropshipping contra entrega</span><div class="ctrl"><b class="min"></b><b class="max"></b><b class="x"></b></div></div>
+      <div class="body">
+        <p>Con mis socios armé una operación de dropshipping en Colombia que superó los $30M en ventas. Probé más de cinco productos, escribí las páginas de venta y fabriqué los anuncios con IA: plastilina, personajes 3D y canciones estilo musical. Esa tienda ya la cerré; me quedé con el método.</p>
+      </div>
+    </article>
+
+    <article class="win light reveal">
+      <div class="title"><i class="ico">③</i><span>Meta Ads para luces LED</span><div class="ctrl"><b class="min"></b><b class="max"></b><b class="x"></b></div></div>
+      <div class="body">
+        <p>Llevo la pauta de un negocio de luces LED para buses y camiones. Lancé la campaña con seis anuncios y una rutina que revisa la cuenta cada noche y pausa sola los que gastan sin vender, para que el presupuesto no se pierda mientras duermo.</p>
+      </div>
+    </article>
+
+    <article class="win light reveal">
+      <div class="title"><i class="ico">④</i><span>Catálogo y página de producto</span><div class="ctrl"><b class="min"></b><b class="max"></b><b class="x"></b></div></div>
+      <div class="body">
+        <p>Reconstruí el catálogo de un almacén de repuestos de Cali: 457 fotos de producto editadas con IA, sin un solo error y por US$6,43 en total. Además escribí la ficha y el copy de la página de la exploradora LED, su primer producto en línea.</p>
+      </div>
+    </article>
+
+    <article class="win light reveal">
+      <div class="title"><i class="ico">⑤</i><span>Pregón</span><div class="ctrl"><b class="min"></b><b class="max"></b><b class="x"></b></div></div>
+      <div class="body">
+        <p>Cofundé Pregón, marketing con IA para microempresas: el dueño sube fotos y su guion, y en 24 horas tiene fotos editadas, video y pauta en Meta. Ya tiene un piloto con clientes que pagan, un demo funcionando y landing pública.</p>
+        <a class="chip" href="https://pregonai.github.io" target="_blank" rel="noopener">Ver la landing ↗</a>
+      </div>
+    </article>
+
+    <article class="win light reveal">
+      <div class="title"><i class="ico">⑥</i><span>jacoecom</span><div class="ctrl"><b class="min"></b><b class="max"></b><b class="x"></b></div></div>
+      <div class="body">
+        <p>Construyo en público: cada semana mido qué contenido funciona y por qué. Encontré una brecha de 93 veces en alcance entre mi mejor y mi peor publicación, y reordené todo alrededor de lo que sí viaja. Ahora ofrezco consultoría de e-commerce a empresas y clases privadas de dropshipping.</p>
+        <a class="chip" href="https://www.instagram.com/jacoecom/" target="_blank" rel="noopener">Ver el Instagram ↗</a>
+        <a class="chip" href="https://www.youtube.com/@jacoecom" target="_blank" rel="noopener">Ver el YouTube ↗</a>
+      </div>
+    </article>
+
+    <section class="win dark reveal" id="nodo">
+      <div class="title"><i class="ico">★</i><span>Nodo Founders</span><div class="ctrl"><b class="min"></b><b class="max"></b><b class="x"></b></div></div>
+      <div class="body center">
+        <p class="big">Una comunidad de founders de LATAM de la que hago parte.</p>
+        <a class="btn" href="https://chat.whatsapp.com/Fb8xyDe8sBm7F8f1YbHhme" target="_blank" rel="noopener">Entrar al grupo de WhatsApp</a>
+      </div>
     </section>
+
+    <footer>© <span id="y">2026</span> jacoecom · hecho con cariño y con IA</footer>
   </main>
   <script src="app.js"></script>
 </body>
